@@ -1,0 +1,43 @@
+{
+  "name": "flight-tracker",
+  "version": "1.0.0",
+  "description": "Multi-city flight search, award tracking, and price alerts with customizable filters",
+  "main": "dist/index.js",
+  "bin": {
+    "flight-tracker": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "search": "ts-node src/cli.ts search",
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ItalianScallian-bot/flight-tracker.git"
+  },
+  "keywords": [
+    "flights",
+    "award",
+    "points",
+    "travel",
+    "multi-city",
+    "price-tracking",
+    "alerts"
+  ],
+  "author": "ItalianScallian-bot",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ItalianScallian-bot/flight-tracker/issues"
+  },
+  "homepage": "https://github.com/ItalianScallian-bot/flight-tracker#readme",
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "yaml": "^2.3.4"
+  }
+}
